@@ -3,6 +3,23 @@
   "generated_at": "2026-11-27T17:52:30Z",
   "plugins": [
     {
+      "slug": "ap-callouts",
+      "name": "Callout Boxes",
+      "version": "0.1.0",
+      "description": "[callout type=\"info|tip|warning|danger\" title=\"...\"] shortcode for note/tip/warning boxes with configurable labels.",
+      "requires": "0.4.0-beta",
+      "license": "GPL-2.0-or-later",
+      "type": "plugin",
+      "download_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-callouts/releases/ap-callouts-0.1.0.zip",
+      "signature_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-callouts/releases/ap-callouts-0.1.0.zip.minisig",
+      "sha256": "fdc220b8fec37a3913e5694738d7bfcc29fe04243344461a86d4600a45b3b41e",
+      "size": 17037,
+      "signature": "RUSLydGy04pSdtOxRGv/BSw94VQ/XUlyuLmUJ1toKzMrmqIFGAoyVSFte51R2OAYnpPGX11/DLAyNDGdgbAZgfGYA2IFt3iBTQw=",
+      "signature_trusted_comment": "ap-callouts-0.1.0.zip sha256:fdc220b8fec37a3913e5694738d7bfcc29fe04243344461a86d4600a45b3b41e source:8a190992278a",
+      "source_commit": "8a190992278adcfeeeee984a340df22b7436b593",
+      "released": "2026-11-27"
+    },
+    {
       "slug": "ap-llms-txt",
       "name": "LLMs.txt",
       "version": "0.1.0",
