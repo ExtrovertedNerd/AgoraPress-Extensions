@@ -1,0 +1,32 @@
+.ap-button {
+    display: inline-block;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    line-height: 1;
+}
+.ap-button:focus-visible {
+    outline: 2px solid #1d4ed8;
+    outline-offset: 2px;
+}
+.ap-button:hover {
+    opacity: 0.85;
+}
+.ap-button-sm { padding: 0.35em 0.8em; }
+.ap-button-md { padding: 0.55em 1.2em; }
+.ap-button-lg { padding: 0.75em 1.6em; }
+.ap-button-primary {
+    background-color: #1d4ed8;
+    color: #ffffff;
+}
+.ap-button-secondary {
+    background-color: #e5e7eb;
+    color: #111827;
+}
+.ap-button-outline {
+    background-color: transparent;
+    border: 2px solid #1d4ed8;
+    color: #1d4ed8;
+}
