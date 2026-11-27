@@ -54,6 +54,23 @@
       "released": "2026-11-27"
     },
     {
+      "slug": "ap-recipe-card",
+      "name": "Recipe Card",
+      "version": "0.1.0",
+      "description": "Recipe cards with ingredients, steps, times and servings, rendered by [recipe id=N] with Recipe JSON-LD.",
+      "requires": "0.4.0-beta",
+      "license": "GPL-2.0-or-later",
+      "type": "plugin",
+      "download_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-recipe-card/releases/ap-recipe-card-0.1.0.zip",
+      "signature_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-recipe-card/releases/ap-recipe-card-0.1.0.zip.minisig",
+      "sha256": "ca420d0c3330b47c5d1946886dd779d64d661ef74f1c62d9104218424809e42c",
+      "size": 19332,
+      "signature": "RUSLydGy04pSdtb/GhIiXPSyzaml4F+1ug/b6OwePFSGGI444cE2XrMsJiX1FEqHFI1nmbDtTjO9V84tx8GUdFI9hOJNVWCxbw4=",
+      "signature_trusted_comment": "ap-recipe-card-0.1.0.zip sha256:ca420d0c3330b47c5d1946886dd779d64d661ef74f1c62d9104218424809e42c source:6a5f0cefb230",
+      "source_commit": "6a5f0cefb230465143bae0d1ae564d50e474056e",
+      "released": "2026-11-27"
+    },
+    {
       "slug": "ap-security-txt",
       "name": "Security.txt",
       "version": "0.1.0",
