@@ -18,6 +18,23 @@
       "signature_trusted_comment": "ap-llms-txt-0.1.0.zip sha256:33dd6646ecc63f239620e4476b5f46144c784ad3efbd5ee70246e926ed23fc2c source:49b71691389d",
       "source_commit": "49b71691389ddc40aacf957b13464dff8b8e779d",
       "released": "2026-11-27"
+    },
+    {
+      "slug": "ap-security-txt",
+      "name": "Security.txt",
+      "version": "0.1.0",
+      "description": "Serves /.well-known/security.txt (RFC 9116) from settings: contact, expires, policy, languages.",
+      "requires": "0.4.0-beta",
+      "license": "GPL-2.0-or-later",
+      "type": "plugin",
+      "download_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-security-txt/releases/ap-security-txt-0.1.0.zip",
+      "signature_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-security-txt/releases/ap-security-txt-0.1.0.zip.minisig",
+      "sha256": "5304a1e7f840b9730407b81b099e66acd4213b4ce8ca7cbacd5f56e9352497e9",
+      "size": 18060,
+      "signature": "RUSLydGy04pSdtG1PWCrRNu3xt91hHrcfenlfEmEZU5e+p/M4E9k1z1Qu//xTMOFMZ6rZHHDvNUF2DF1EEQ8u/EuT54RX/WUJgQ=",
+      "signature_trusted_comment": "ap-security-txt-0.1.0.zip sha256:5304a1e7f840b9730407b81b099e66acd4213b4ce8ca7cbacd5f56e9352497e9 source:a5059109d3e6",
+      "source_commit": "a5059109d3e662faeb1516711c5e58d029c90b3d",
+      "released": "2026-11-27"
     }
   ],
   "themes": []
