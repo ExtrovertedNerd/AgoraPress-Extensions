@@ -1,0 +1,328 @@
+/* Gallery, tokenized. Themes restyle via the --ap-gallery-* custom properties.
+ *
+ * On the page the gallery takes its text colour from the theme: with no token set, text, captions
+ * and links inherit the page colour, so they read on a light or a dark theme. The Play button and
+ * the current page number carry their own light-on-dark pair (--ap-gallery-btn-*, 15:1). The
+ * full-screen player is always dark and has its own light text (--ap-gallery-player-*).
+ */
+
+:root {
+  --ap-gallery-border: var(--ap-card-border, rgba(128, 128, 128, 0.45));
+  --ap-gallery-overlay: rgba(0, 0, 0, 0.88);
+  --ap-gallery-btn-bg: #1b1b1b;
+  --ap-gallery-btn-fg: #ffffff;
+  --ap-gallery-stage-cap: #e6e6e6;
+  --ap-gallery-player-fg: #f3ead7;
+  --ap-gallery-player-muted: #d0c6b2;
+  --ap-gallery-player-accent: #e2c880;
+}
+
+.ap-gallery,
+.ap-gallery-index,
+.ap-gallery-album {
+  color: var(--ap-gallery-fg, inherit);
+}
+
+.ap-gallery a,
+.ap-gallery-index a,
+.ap-gallery-album a {
+  color: var(--ap-gallery-accent, inherit);
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+
+.ap-gallery img,
+.ap-gallery-card img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.ap-gallery__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+  gap: 0.5rem;
+}
+
+.ap-gallery--justified .ap-gallery__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.ap-gallery--justified .ap-gallery__cell {
+  flex: 1 1 11rem;
+}
+
+.ap-gallery--justified .ap-gallery__item img {
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+}
+
+.ap-gallery__item {
+  display: block;
+  position: relative;
+  text-decoration: none;
+  background: var(--ap-gallery-overlay);
+  border: 1px solid var(--ap-gallery-border);
+}
+
+.ap-gallery__item img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.ap-gallery__cap,
+.ap-gallery-image figcaption {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.9rem;
+  color: var(--ap-gallery-muted, inherit);
+}
+
+.ap-gallery__toolbar {
+  margin: 0 0 1rem;
+}
+
+/* a.ap-gallery__play: the extra element keeps this above the generic `.ap-gallery a` link colour. */
+.ap-gallery a.ap-gallery__play,
+.ap-gallery a.ap-gallery__play:visited {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.35rem 1rem;
+  border: 2px solid var(--ap-gallery-btn-fg);
+  outline: 1px solid var(--ap-gallery-btn-bg);
+  color: var(--ap-gallery-btn-fg);
+  background: var(--ap-gallery-btn-bg);
+  text-decoration: none;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.ap-gallery__stage {
+  margin: 0 0 0.75rem;
+  background: #000;
+}
+
+/* The inline slideshow stage is always black, so its caption has its own light colour (16:1)
+   instead of the theme text colour, which is dark on a light theme. */
+.ap-gallery__stage .ap-gallery__cap {
+  color: var(--ap-gallery-stage-cap, #e6e6e6);
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+}
+
+.ap-gallery__stage img {
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.ap-gallery__strip {
+  list-style: none;
+  margin: 0;
+  padding: 0.4rem 0;
+  display: flex;
+  gap: 0.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.ap-gallery__frame {
+  display: block;
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  border: 2px solid transparent;
+}
+
+.ap-gallery--strip-sm .ap-gallery__frame img { width: 3.5rem; height: 2.4rem; object-fit: cover; }
+.ap-gallery--strip-md .ap-gallery__frame img { width: 5.5rem; height: 3.6rem; object-fit: cover; }
+
+.ap-gallery__frame.is-current {
+  border-color: var(--ap-gallery-btn-bg);
+}
+
+.ap-gallery__pager {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 1.25rem;
+}
+
+.ap-gallery__pager a,
+.ap-gallery__pager span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid var(--ap-gallery-border);
+  text-decoration: none;
+  color: inherit;
+}
+
+.ap-gallery__pager .is-current {
+  background: var(--ap-gallery-btn-bg);
+  color: var(--ap-gallery-btn-fg);
+  border-color: var(--ap-gallery-btn-bg);
+}
+
+.ap-gallery-index__grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1.25rem;
+}
+
+.ap-gallery-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid var(--ap-gallery-border);
+  background: transparent;
+}
+
+.ap-gallery-card img,
+.ap-gallery-card__ph {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  background: #1a1a1a;
+}
+
+.ap-gallery-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.75rem 0.85rem 1rem;
+}
+
+.ap-gallery-card__ex {
+  color: var(--ap-gallery-muted, inherit);
+  font-size: 0.9rem;
+}
+
+.ap-gallery__empty {
+  color: var(--ap-gallery-muted, inherit);
+  font-style: italic;
+}
+
+.ap-gallery-crumbs {
+  margin: 0 0 1rem;
+  font-size: 0.9rem;
+  color: var(--ap-gallery-muted, inherit);
+}
+
+.ap-gallery-player {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  /* Rows: control bar, stage (image and caption), film strip. The stage row takes what is left
+     (minmax(0, 1fr)), so the image shrinks to fit and the caption can never run under the strip. */
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  background: var(--ap-gallery-overlay);
+  color: var(--ap-gallery-player-fg);
+}
+
+.ap-gallery-player[hidden] { display: none; }
+
+.ap-gallery-player__stage {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  justify-items: center;
+  align-items: center;
+  min-height: 0;
+  overflow: hidden;
+  padding: 0.5rem 1rem;
+}
+
+.ap-gallery-player__stage img {
+  min-height: 0;
+  max-width: 100%;
+  max-height: 100%;
+  align-self: end; /* the caption sits right under the picture */
+  object-fit: contain;
+}
+
+.ap-gallery-player__cap {
+  margin: 0.5rem 0 0;
+  text-align: center;
+  color: var(--ap-gallery-player-muted);
+  max-width: 50rem;
+}
+
+.ap-gallery-player__strip {
+  flex: 0 0 auto;
+  display: flex;
+  gap: 0.2rem;
+  overflow-x: auto;
+  padding: 0.5rem 0.75rem 0.85rem;
+  background: #000;
+  border-top: 1px solid var(--ap-gallery-border);
+}
+
+.ap-gallery-player__strip button {
+  flex: 0 0 auto;
+  padding: 0;
+  border: 2px solid transparent;
+  background: transparent;
+  cursor: pointer;
+}
+
+.ap-gallery-player__strip button.is-current {
+  border-color: var(--ap-gallery-player-accent);
+}
+
+.ap-gallery-player__strip img {
+  display: block;
+  width: 5rem;
+  height: 3.2rem;
+  object-fit: cover;
+}
+
+.ap-gallery-player__bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  justify-content: center;
+  padding: 0.4rem;
+}
+
+.ap-gallery-player__bar [hidden] { display: none; }
+
+.ap-gallery-player__bar a,
+.ap-gallery-player__bar button {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--ap-gallery-player-accent);
+  background: transparent;
+  color: var(--ap-gallery-player-accent);
+  cursor: pointer;
+  font: inherit;
+}
+
+.ap-gallery-player:focus { outline: none; }
+.ap-gallery-player :focus-visible {
+  outline: 3px solid var(--ap-gallery-player-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ap-gallery-player__strip,
+  .ap-gallery__strip {
+    scroll-behavior: auto;
+  }
+}
