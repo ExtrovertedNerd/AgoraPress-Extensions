@@ -1,7 +1,24 @@
 {
   "catalog_version": 1,
-  "generated_at": "2026-11-30T16:08:54Z",
+  "generated_at": "2026-11-30T16:09:22Z",
   "plugins": [
+    {
+      "slug": "ap-ads-txt",
+      "name": "Ads.txt Manager",
+      "version": "0.1.0",
+      "description": "Edit and serve /ads.txt and /app-ads.txt with line validation.",
+      "requires": "0.4.0-beta",
+      "license": "GPL-2.0-or-later",
+      "type": "plugin",
+      "download_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-ads-txt/releases/ap-ads-txt-0.1.0.zip",
+      "signature_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-ads-txt/releases/ap-ads-txt-0.1.0.zip.minisig",
+      "sha256": "1ffcd9d6243c9f2cec6602ac253262384cb0ff07d4e9241639ad3638c87bcc50",
+      "size": 17328,
+      "signature": "RUSLydGy04pSdnT7UQ/Fwu8PunSJT63JXHvXovxabEsm6+65bfhO8DzxW5VP70pnUjv5mEYSQpilmIFZ42lBWYMC+88QUCzsKwk=",
+      "signature_trusted_comment": "ap-ads-txt-0.1.0.zip sha256:1ffcd9d6243c9f2cec6602ac253262384cb0ff07d4e9241639ad3638c87bcc50 source:e2fe33fe1eb1",
+      "source_commit": "e2fe33fe1eb1b5f2b27a0d9d9e613fb9d4fa2764",
+      "released": "2026-11-30"
+    },
     {
       "slug": "ap-ai-crawler-control",
       "name": "AI Crawler Control",
