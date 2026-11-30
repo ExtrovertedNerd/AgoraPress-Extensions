@@ -1,6 +1,6 @@
 {
   "catalog_version": 1,
-  "generated_at": "2026-11-30T16:08:26Z",
+  "generated_at": "2026-11-30T16:08:54Z",
   "plugins": [
     {
       "slug": "ap-ai-crawler-control",
@@ -86,6 +86,23 @@
       "signature_trusted_comment": "ap-gallery-1.0.1.zip sha256:37197dd643682117e1974aa197e58cb055f19b6be4e893dcc3ed0afc49a59c43 source:622bf68cf13e",
       "source_commit": "622bf68cf13e8a26d073aac90fc2040adce5c523",
       "released": "2026-11-28"
+    },
+    {
+      "slug": "ap-html-sitemap",
+      "name": "HTML Sitemap",
+      "version": "0.1.0",
+      "description": "[html_sitemap] shortcode listing pages and recent posts grouped by type, with exclusions and limits.",
+      "requires": "0.4.0-beta",
+      "license": "GPL-2.0-or-later",
+      "type": "plugin",
+      "download_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-html-sitemap/releases/ap-html-sitemap-0.1.0.zip",
+      "signature_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-html-sitemap/releases/ap-html-sitemap-0.1.0.zip.minisig",
+      "sha256": "b9460bf1799bf8d4d2b7eb618d6ee82fefa264ed7cadb68af7a9884c3b28ffa0",
+      "size": 18261,
+      "signature": "RUSLydGy04pSdtS1GpZlyGVRiBwNzczqqcoPZzNdpOfzU+XbFVCk7b9DCpVhTwlEOn9o0VY5VDBtJF/KBMdOLTwjKMyxOrx6sA8=",
+      "signature_trusted_comment": "ap-html-sitemap-0.1.0.zip sha256:b9460bf1799bf8d4d2b7eb618d6ee82fefa264ed7cadb68af7a9884c3b28ffa0 source:71a02ad1e5c2",
+      "source_commit": "71a02ad1e5c2f8af6d812e159c0c704d882f6326",
+      "released": "2026-11-30"
     },
     {
       "slug": "ap-llms-txt",
