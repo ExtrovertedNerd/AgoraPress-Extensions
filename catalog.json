@@ -1,6 +1,6 @@
 {
   "catalog_version": 1,
-  "generated_at": "2026-11-30T16:09:50Z",
+  "generated_at": "2026-11-30T16:10:18Z",
   "plugins": [
     {
       "slug": "ap-ads-txt",
@@ -103,6 +103,23 @@
       "signature_trusted_comment": "ap-callouts-0.1.0.zip sha256:fdc220b8fec37a3913e5694738d7bfcc29fe04243344461a86d4600a45b3b41e source:8a190992278a",
       "source_commit": "8a190992278adcfeeeee984a340df22b7436b593",
       "released": "2026-11-27"
+    },
+    {
+      "slug": "ap-email-obfuscate",
+      "name": "Email Obfuscator",
+      "version": "0.1.0",
+      "description": "Protects email addresses in post content from harvesters by encoding them as HTML entities and rewriting mailto links.",
+      "requires": "0.4.0-beta",
+      "license": "GPL-2.0-or-later",
+      "type": "plugin",
+      "download_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-email-obfuscate/releases/ap-email-obfuscate-0.1.0.zip",
+      "signature_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-email-obfuscate/releases/ap-email-obfuscate-0.1.0.zip.minisig",
+      "sha256": "909dd74d6478ac3d37efc1cb6e6080e48d84ff9ed434db861c366fba53df7dcc",
+      "size": 18210,
+      "signature": "RUSLydGy04pSdqfsXUfxMBnylOYmrUFGbF96tLkB+AhxrzjThMGBi407WkGlcNR1Pu5MYiVGMpx51zw53/qeNnDtY54cAvZ/LAU=",
+      "signature_trusted_comment": "ap-email-obfuscate-0.1.0.zip sha256:909dd74d6478ac3d37efc1cb6e6080e48d84ff9ed434db861c366fba53df7dcc source:a7c55ce1625f",
+      "source_commit": "a7c55ce1625f353963c8ebdd8b6e90e0372c1f90",
+      "released": "2026-11-30"
     },
     {
       "slug": "ap-gallery",
