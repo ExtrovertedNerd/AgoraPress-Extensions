@@ -1,6 +1,6 @@
 {
   "catalog_version": 1,
-  "generated_at": "2026-11-30T16:09:22Z",
+  "generated_at": "2026-11-30T16:09:50Z",
   "plugins": [
     {
       "slug": "ap-ads-txt",
@@ -69,6 +69,23 @@
       "signature_trusted_comment": "ap-buttons-0.1.0.zip sha256:296456071f3de08869b46195277e25f07b11914525152ecf003e318cc56093b8 source:2ea1ebace78d",
       "source_commit": "2ea1ebace78de70582cfe834c75f00fd4a435e40",
       "released": "2026-11-27"
+    },
+    {
+      "slug": "ap-cache-headers",
+      "name": "Cache Headers",
+      "version": "0.1.0",
+      "description": "Sets Cache-Control / Expires headers for pages by visitor type and path rules (no page cache, just headers).",
+      "requires": "0.4.0-beta",
+      "license": "GPL-2.0-or-later",
+      "type": "plugin",
+      "download_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-cache-headers/releases/ap-cache-headers-0.1.0.zip",
+      "signature_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-cache-headers/releases/ap-cache-headers-0.1.0.zip.minisig",
+      "sha256": "f03ef2ce0e269bc68ddca5705a478a47d888184f50cf22f2e400efaeabb7a091",
+      "size": 18594,
+      "signature": "RUSLydGy04pSdoLVx+7z4fo06PshKT4euE1ZPRO8PSqoMW6kUpd/pxxLz3riWtJdqeIBFxEPrZNTVUF3WZ0KTnIeJcdeTw0vPQk=",
+      "signature_trusted_comment": "ap-cache-headers-0.1.0.zip sha256:f03ef2ce0e269bc68ddca5705a478a47d888184f50cf22f2e400efaeabb7a091 source:1b64201c47e3",
+      "source_commit": "1b64201c47e3f2b10ce7e7dcace43f51510b13d5",
+      "released": "2026-11-30"
     },
     {
       "slug": "ap-callouts",
