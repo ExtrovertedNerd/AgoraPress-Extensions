@@ -1,6 +1,6 @@
 {
   "catalog_version": 1,
-  "generated_at": "2026-11-30T15:37:23Z",
+  "generated_at": "2026-11-30T16:08:23Z",
   "plugins": [
     {
       "slug": "ap-ai-crawler-control",
@@ -17,6 +17,23 @@
       "signature": "RUSLydGy04pSdpCKDDyy4EVWRRKks+fQu6ql9wyfTqfzJsODXCmTEwW3L4IGq1VtYXxwACxfHdVi5qf5IcQRKTZOKp8mPmkMVAk=",
       "signature_trusted_comment": "ap-ai-crawler-control-0.1.0.zip sha256:e1d330ca85195478359c9afeb31dda253d5ad800a9464ff1ce44428eee84ca24 source:29bec32b3b15",
       "source_commit": "29bec32b3b15c43cfb2985050c09ec18c7140a49",
+      "released": "2026-11-30"
+    },
+    {
+      "slug": "ap-article-schema",
+      "name": "Article Schema",
+      "version": "0.1.0",
+      "description": "Adds Article / BlogPosting JSON-LD (headline, dates, author, image, publisher) to single posts.",
+      "requires": "0.4.0-beta",
+      "license": "GPL-2.0-or-later",
+      "type": "plugin",
+      "download_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-article-schema/releases/ap-article-schema-0.1.0.zip",
+      "signature_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-article-schema/releases/ap-article-schema-0.1.0.zip.minisig",
+      "sha256": "cd8dc81b35743af404b46858eb2fb67703e6856367d099fe2a8d8df55eeeff26",
+      "size": 17930,
+      "signature": "RUSLydGy04pSdgiSSJ0/+gBQ6+mWtVwTO2tc3Z56PMqVACB4IOHwqO5p10k/dQ4ftStir7+ftMwsUidrVKycpuEmhFJ3L4IqyAg=",
+      "signature_trusted_comment": "ap-article-schema-0.1.0.zip sha256:cd8dc81b35743af404b46858eb2fb67703e6856367d099fe2a8d8df55eeeff26 source:caecbec4f47d",
+      "source_commit": "caecbec4f47d64b62ab94fa2c0441ecba62ad6fc",
       "released": "2026-11-30"
     },
     {
