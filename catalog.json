@@ -1,6 +1,6 @@
 {
   "catalog_version": 1,
-  "generated_at": "2026-11-30T16:08:23Z",
+  "generated_at": "2026-11-30T16:08:26Z",
   "plugins": [
     {
       "slug": "ap-ai-crawler-control",
@@ -103,6 +103,23 @@
       "signature_trusted_comment": "ap-llms-txt-0.1.0.zip sha256:33dd6646ecc63f239620e4476b5f46144c784ad3efbd5ee70246e926ed23fc2c source:49b71691389d",
       "source_commit": "49b71691389ddc40aacf957b13464dff8b8e779d",
       "released": "2026-11-27"
+    },
+    {
+      "slug": "ap-old-post-notice",
+      "name": "Old Post Notice",
+      "version": "0.1.0",
+      "description": "Shows a configurable notice on posts older than N days (\"This article is over 2 years old\").",
+      "requires": "0.4.0-beta",
+      "license": "GPL-2.0-or-later",
+      "type": "plugin",
+      "download_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-old-post-notice/releases/ap-old-post-notice-0.1.0.zip",
+      "signature_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-old-post-notice/releases/ap-old-post-notice-0.1.0.zip.minisig",
+      "sha256": "7458cb45164c208f631c47e0f868a9fdb4230c69414b6c50c5f9a3518cd93dba",
+      "size": 17878,
+      "signature": "RUSLydGy04pSdlL3aUoW34HBr5URf5MJIdYep6MWwmMYx0kJ4JkmCfGuJbxy2OqHcIQYO9BjX9Wrs/1ny4MdSz5mkd7vMHyReAI=",
+      "signature_trusted_comment": "ap-old-post-notice-0.1.0.zip sha256:7458cb45164c208f631c47e0f868a9fdb4230c69414b6c50c5f9a3518cd93dba source:79d646fc2dd4",
+      "source_commit": "79d646fc2dd4daaacbf4a289f12ed115f6a4febe",
+      "released": "2026-11-30"
     },
     {
       "slug": "ap-recipe-card",
