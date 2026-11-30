@@ -1,6 +1,6 @@
 {
   "catalog_version": 1,
-  "generated_at": "2026-11-30T17:08:08Z",
+  "generated_at": "2026-11-30T17:08:11Z",
   "plugins": [
     {
       "slug": "ap-ads-txt",
@@ -289,6 +289,23 @@
       "signature": "RUSLydGy04pSdvjf0Z3FcZhG30ETXpLqAosrYeCiRK3CTLRptNgPwS5LOs+8rTrCl85WyhDzdWOi/d7M2on1+TmnzrVacNEC1w4=",
       "signature_trusted_comment": "ap-verification-meta-0.1.0.zip sha256:516616b6f8d08af1cc57066a13f1702c68eb94cf2ce0d5dad18f574c84b80123 source:45f9b0fa055f",
       "source_commit": "45f9b0fa055fa08f2433483a03bfa705b76237da",
+      "released": "2026-11-30"
+    },
+    {
+      "slug": "ap-welcome-email",
+      "name": "Welcome Email",
+      "version": "0.1.0",
+      "description": "Customizable welcome email sent to new users, with placeholders and a send-test button.",
+      "requires": "0.4.0-beta",
+      "license": "GPL-2.0-or-later",
+      "type": "plugin",
+      "download_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-welcome-email/releases/ap-welcome-email-0.1.0.zip",
+      "signature_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/plugins/ap-welcome-email/releases/ap-welcome-email-0.1.0.zip.minisig",
+      "sha256": "a7005fef75cbbb57ff0f8d6747efd37eff12f52cfd63fe8ba6696aeaf26ba4f2",
+      "size": 20900,
+      "signature": "RUSLydGy04pSdr29MxzJDth3qSfEpzAJrgGEorkD68LWs2Ljlvv+ARESKBtirSQzuG6Rqehijz7izYqqt9M7uI5rl3NJqZhTnwM=",
+      "signature_trusted_comment": "ap-welcome-email-0.1.0.zip sha256:a7005fef75cbbb57ff0f8d6747efd37eff12f52cfd63fe8ba6696aeaf26ba4f2 source:5b3a9db29df6",
+      "source_commit": "5b3a9db29df67d60e8d727192c6709ed7a36ede4",
       "released": "2026-11-30"
     }
   ],
