@@ -1,6 +1,6 @@
 {
   "catalog_version": 1,
-  "generated_at": "2026-12-04T03:35:25Z",
+  "generated_at": "2026-12-04T03:35:26Z",
   "plugins": [
     {
       "slug": "ap-ads-txt",
@@ -375,6 +375,23 @@
       "size": 147760,
       "signature": "RUSLydGy04pSdk7KmmRohLoZtF+lKu90llN/cAtEhgCW2HqaObj8+QcRt+cv/RJMslYjVgKmWGXRBncAUOu8sUflGgb2hnVfxQ0=",
       "signature_trusted_comment": "knowledge-base-codex-1.0.0.zip sha256:db7516f5c19c6ad2a5695e4808d060ca2ea4c789240951fc669dea5128b52be5 source:d9b9adc422e5",
+      "source_commit": "d9b9adc422e5342f467dbabd8977470e5d29583d",
+      "released": "2026-12-03"
+    },
+    {
+      "slug": "merch-hub-marquee",
+      "name": "Merch Hub: Marquee",
+      "version": "1.0.0",
+      "description": "A creator hub for YouTubers, streamers, podcasters, and musicians. A video or episode embed, social links, featured drops, and a newsletter. Light and dark follow the device, with a header toggle for Auto, Light, and Dark.",
+      "requires": "0.3.0",
+      "license": "GNU General Public License v2 or later",
+      "type": "theme",
+      "download_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/themes/merch-hub-marquee/releases/merch-hub-marquee-1.0.0.zip",
+      "signature_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/themes/merch-hub-marquee/releases/merch-hub-marquee-1.0.0.zip.minisig",
+      "sha256": "8fc0789466cc77ac4861b8d993e2df6f921d30b229192138c087fca92a9ab010",
+      "size": 382980,
+      "signature": "RUSLydGy04pSdh7ZKwK7JSwQWgAn8gQlijfJCqIdKofb1D9CwXRm1cYwiwX3ZzYz7y4DcoBtGtPSm89NiyNJ0j34PJzkqzJ8YQQ=",
+      "signature_trusted_comment": "merch-hub-marquee-1.0.0.zip sha256:8fc0789466cc77ac4861b8d993e2df6f921d30b229192138c087fca92a9ab010 source:d9b9adc422e5",
       "source_commit": "d9b9adc422e5342f467dbabd8977470e5d29583d",
       "released": "2026-12-03"
     }
