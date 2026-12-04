@@ -1,6 +1,6 @@
 {
   "catalog_version": 1,
-  "generated_at": "2026-12-04T03:35:24Z",
+  "generated_at": "2026-12-04T03:35:25Z",
   "plugins": [
     {
       "slug": "ap-ads-txt",
@@ -358,6 +358,23 @@
       "size": 121784,
       "signature": "RUSLydGy04pSdtWXBpqJipsSXeSb6j6tlWnm/eCEAro2Ng+JMFLAtjwUJotIWsdHQZebvIPybkAZxfa1bJXgzoozWe+48WcPYA8=",
       "signature_trusted_comment": "forum-first-townsquare-1.0.0.zip sha256:134df5e145c7ba09dcfe6f2057fefdabe99523a92a6c8ac5fe3ee811df199c44 source:d9b9adc422e5",
+      "source_commit": "d9b9adc422e5342f467dbabd8977470e5d29583d",
+      "released": "2026-12-03"
+    },
+    {
+      "slug": "knowledge-base-codex",
+      "name": "Knowledge Base: Codex",
+      "version": "1.0.0",
+      "description": "A documentation theme for open-source projects, software products, and support hubs. A contents tree, a prominent search field, quiet code blocks, and previous/next between articles. Light and dark follow the device, with a header toggle for Auto, Light, and Dark.",
+      "requires": "0.3.0",
+      "license": "GNU General Public License v2 or later",
+      "type": "theme",
+      "download_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/themes/knowledge-base-codex/releases/knowledge-base-codex-1.0.0.zip",
+      "signature_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/themes/knowledge-base-codex/releases/knowledge-base-codex-1.0.0.zip.minisig",
+      "sha256": "db7516f5c19c6ad2a5695e4808d060ca2ea4c789240951fc669dea5128b52be5",
+      "size": 147760,
+      "signature": "RUSLydGy04pSdk7KmmRohLoZtF+lKu90llN/cAtEhgCW2HqaObj8+QcRt+cv/RJMslYjVgKmWGXRBncAUOu8sUflGgb2hnVfxQ0=",
+      "signature_trusted_comment": "knowledge-base-codex-1.0.0.zip sha256:db7516f5c19c6ad2a5695e4808d060ca2ea4c789240951fc669dea5128b52be5 source:d9b9adc422e5",
       "source_commit": "d9b9adc422e5342f467dbabd8977470e5d29583d",
       "released": "2026-12-03"
     }
