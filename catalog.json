@@ -1,6 +1,6 @@
 {
   "catalog_version": 1,
-  "generated_at": "2026-12-04T03:35:28Z",
+  "generated_at": "2026-12-04T03:35:29Z",
   "plugins": [
     {
       "slug": "ap-ads-txt",
@@ -426,6 +426,23 @@
       "size": 134076,
       "signature": "RUSLydGy04pSdqP6/EOPJw3ygro0JL3Iiu9n3PUKTq4QinqSE7LCdb3/TZ8jveOCv/d2MFIOJQDRx5gFjNlELcku/fiTORuCkgE=",
       "signature_trusted_comment": "personal-blog-folio-1.0.0.zip sha256:1a9e24dc3eed0b2ffe543f4e8bf959870bb820e05ae53afa17d1fb9185e691b3 source:d9b9adc422e5",
+      "source_commit": "d9b9adc422e5342f467dbabd8977470e5d29583d",
+      "released": "2026-12-03"
+    },
+    {
+      "slug": "product-catalog-bazaar",
+      "name": "Product Catalog: Bazaar",
+      "version": "1.0.0",
+      "description": "A storefront for shops selling digital goods, merch, and physical items. The stall is a product grid with category filters, a product detail layout, and a cart and checkout header. Light and dark follow the device, with a header toggle for Auto, Light, and Dark.",
+      "requires": "0.3.0",
+      "license": "GNU General Public License v2 or later",
+      "type": "theme",
+      "download_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/themes/product-catalog-bazaar/releases/product-catalog-bazaar-1.0.0.zip",
+      "signature_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/themes/product-catalog-bazaar/releases/product-catalog-bazaar-1.0.0.zip.minisig",
+      "sha256": "e5137e71ad79160b3028f8e9e5fbd05b07d22ddaf325fc9421b1982a5bb2c9c9",
+      "size": 265178,
+      "signature": "RUSLydGy04pSdilon+vn6W6VS2LXjRnUvbuKP6tCpkCWwwqPbSRbspzkyXFRw7FrZZdvmjF27ShzcrI+XxMCZo9n07Np6T+XCgE=",
+      "signature_trusted_comment": "product-catalog-bazaar-1.0.0.zip sha256:e5137e71ad79160b3028f8e9e5fbd05b07d22ddaf325fc9421b1982a5bb2c9c9 source:d9b9adc422e5",
       "source_commit": "d9b9adc422e5342f467dbabd8977470e5d29583d",
       "released": "2026-12-03"
     }
