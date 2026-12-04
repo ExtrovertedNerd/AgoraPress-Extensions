@@ -1,6 +1,6 @@
 {
   "catalog_version": 1,
-  "generated_at": "2026-12-04T03:35:26Z",
+  "generated_at": "2026-12-04T03:35:27Z",
   "plugins": [
     {
       "slug": "ap-ads-txt",
@@ -392,6 +392,23 @@
       "size": 382980,
       "signature": "RUSLydGy04pSdh7ZKwK7JSwQWgAn8gQlijfJCqIdKofb1D9CwXRm1cYwiwX3ZzYz7y4DcoBtGtPSm89NiyNJ0j34PJzkqzJ8YQQ=",
       "signature_trusted_comment": "merch-hub-marquee-1.0.0.zip sha256:8fc0789466cc77ac4861b8d993e2df6f921d30b229192138c087fca92a9ab010 source:d9b9adc422e5",
+      "source_commit": "d9b9adc422e5342f467dbabd8977470e5d29583d",
+      "released": "2026-12-03"
+    },
+    {
+      "slug": "news-broadsheet",
+      "name": "News: Broadsheet",
+      "version": "1.0.0",
+      "description": "Editorial magazine theme. Centered masthead, featured lead story, category grids, and a sidebar newsletter slot. Light and dark follow the device, with a header toggle for Auto, Light, and Dark. Suited to blogs, indie news, hobby publications, and content networks.",
+      "requires": "0.3.0",
+      "license": "GNU General Public License v2 or later",
+      "type": "theme",
+      "download_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/themes/news-broadsheet/releases/news-broadsheet-1.0.0.zip",
+      "signature_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/themes/news-broadsheet/releases/news-broadsheet-1.0.0.zip.minisig",
+      "sha256": "e55b33d1921d930bfeea5a913792aa7049a7b14c3d1827ea6eb0983e38e38a52",
+      "size": 158248,
+      "signature": "RUSLydGy04pSdjW9ca8sDkK3jVdawcOT/RrYUFjPijOkgyfotBDBaH3ugPwHiGObK+npkEu5UN+PN4TAlpVqUqI/jLjY8e2G4wc=",
+      "signature_trusted_comment": "news-broadsheet-1.0.0.zip sha256:e55b33d1921d930bfeea5a913792aa7049a7b14c3d1827ea6eb0983e38e38a52 source:d9b9adc422e5",
       "source_commit": "d9b9adc422e5342f467dbabd8977470e5d29583d",
       "released": "2026-12-03"
     }
