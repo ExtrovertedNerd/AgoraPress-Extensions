@@ -1,6 +1,6 @@
 {
   "catalog_version": 1,
-  "generated_at": "2026-12-04T03:35:22Z",
+  "generated_at": "2026-12-04T03:35:24Z",
   "plugins": [
     {
       "slug": "ap-ads-txt",
@@ -341,6 +341,23 @@
       "size": 275353,
       "signature": "RUSLydGy04pSdohp5vDf2vN64Icvp6Kz7YxUEyIudkq2zlOZfq9062TQYbk7vKh+k/dpHR664c6bizsIYIPTjdZ9y0nviHo5Xwk=",
       "signature_trusted_comment": "agency-pillar-1.0.0.zip sha256:e59f6ebc5e9952e7cfdd6dd868770677632ed2d54f3b10191aa14692cf6c4bd2 source:d9b9adc422e5",
+      "source_commit": "d9b9adc422e5342f467dbabd8977470e5d29583d",
+      "released": "2026-12-03"
+    },
+    {
+      "slug": "forum-first-townsquare",
+      "name": "Forum-First: Townsquare",
+      "version": "1.0.0",
+      "description": "A community theme for clubs, hobby groups, and member communities. The square leads with AgoraPress forums: topic cards, a member header, and readable threads. Light and dark follow the device, with a header toggle for Auto, Light, and Dark.",
+      "requires": "0.3.0",
+      "license": "GNU General Public License v2 or later",
+      "type": "theme",
+      "download_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/themes/forum-first-townsquare/releases/forum-first-townsquare-1.0.0.zip",
+      "signature_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/themes/forum-first-townsquare/releases/forum-first-townsquare-1.0.0.zip.minisig",
+      "sha256": "134df5e145c7ba09dcfe6f2057fefdabe99523a92a6c8ac5fe3ee811df199c44",
+      "size": 121784,
+      "signature": "RUSLydGy04pSdtWXBpqJipsSXeSb6j6tlWnm/eCEAro2Ng+JMFLAtjwUJotIWsdHQZebvIPybkAZxfa1bJXgzoozWe+48WcPYA8=",
+      "signature_trusted_comment": "forum-first-townsquare-1.0.0.zip sha256:134df5e145c7ba09dcfe6f2057fefdabe99523a92a6c8ac5fe3ee811df199c44 source:d9b9adc422e5",
       "source_commit": "d9b9adc422e5342f467dbabd8977470e5d29583d",
       "released": "2026-12-03"
     }
