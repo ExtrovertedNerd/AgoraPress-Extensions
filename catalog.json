@@ -1,6 +1,6 @@
 {
   "catalog_version": 1,
-  "generated_at": "2026-12-04T03:35:29Z",
+  "generated_at": "2026-12-04T03:35:30Z",
   "plugins": [
     {
       "slug": "ap-ads-txt",
@@ -443,6 +443,23 @@
       "size": 265178,
       "signature": "RUSLydGy04pSdilon+vn6W6VS2LXjRnUvbuKP6tCpkCWwwqPbSRbspzkyXFRw7FrZZdvmjF27ShzcrI+XxMCZo9n07Np6T+XCgE=",
       "signature_trusted_comment": "product-catalog-bazaar-1.0.0.zip sha256:e5137e71ad79160b3028f8e9e5fbd05b07d22ddaf325fc9421b1982a5bb2c9c9 source:d9b9adc422e5",
+      "source_commit": "d9b9adc422e5342f467dbabd8977470e5d29583d",
+      "released": "2026-12-03"
+    },
+    {
+      "slug": "visual-showcase-aperture",
+      "name": "Visual Showcase: Aperture",
+      "version": "1.0.0",
+      "description": "A full-bleed portfolio theme for photographers, artists, designers, and indie devs showing screenshots. A filterable masonry grid, poster-sized frames, and lightbox project pages. Light and dark follow the device, with a header toggle for Auto, Light, and Dark.",
+      "requires": "0.3.0",
+      "license": "GNU General Public License v2 or later",
+      "type": "theme",
+      "download_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/themes/visual-showcase-aperture/releases/visual-showcase-aperture-1.0.0.zip",
+      "signature_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/themes/visual-showcase-aperture/releases/visual-showcase-aperture-1.0.0.zip.minisig",
+      "sha256": "ecee7775656a42272afd6138a78844c5f00988f9c9ad1ff45fed2954f226c6bd",
+      "size": 357937,
+      "signature": "RUSLydGy04pSdnWjgkOgBHZzyHyQ4V5O9CFTkl8gTPujqOXkTL+sUMJ6xdj3eIX2DBkocYMeyPXQgyihUWap7pPDdhpclJaG7gw=",
+      "signature_trusted_comment": "visual-showcase-aperture-1.0.0.zip sha256:ecee7775656a42272afd6138a78844c5f00988f9c9ad1ff45fed2954f226c6bd source:d9b9adc422e5",
       "source_commit": "d9b9adc422e5342f467dbabd8977470e5d29583d",
       "released": "2026-12-03"
     }
