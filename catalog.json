@@ -1,6 +1,6 @@
 {
   "catalog_version": 1,
-  "generated_at": "2026-12-04T03:35:27Z",
+  "generated_at": "2026-12-04T03:35:28Z",
   "plugins": [
     {
       "slug": "ap-ads-txt",
@@ -409,6 +409,23 @@
       "size": 158248,
       "signature": "RUSLydGy04pSdjW9ca8sDkK3jVdawcOT/RrYUFjPijOkgyfotBDBaH3ugPwHiGObK+npkEu5UN+PN4TAlpVqUqI/jLjY8e2G4wc=",
       "signature_trusted_comment": "news-broadsheet-1.0.0.zip sha256:e55b33d1921d930bfeea5a913792aa7049a7b14c3d1827ea6eb0983e38e38a52 source:d9b9adc422e5",
+      "source_commit": "d9b9adc422e5342f467dbabd8977470e5d29583d",
+      "released": "2026-12-03"
+    },
+    {
+      "slug": "personal-blog-folio",
+      "name": "Personal Blog: Folio",
+      "version": "1.0.0",
+      "description": "A single-column reading theme for authors, essayists, devs, and newsletters. The latest essay leads, archives stay a clean list, and a subscribe box sits under the writing. Light and dark follow the device, with a header toggle for Auto, Light, and Dark.",
+      "requires": "0.3.0",
+      "license": "GNU General Public License v2 or later",
+      "type": "theme",
+      "download_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/themes/personal-blog-folio/releases/personal-blog-folio-1.0.0.zip",
+      "signature_url": "https://raw.githubusercontent.com/ExtrovertedNerd/AgoraPress-Extensions/master/themes/personal-blog-folio/releases/personal-blog-folio-1.0.0.zip.minisig",
+      "sha256": "1a9e24dc3eed0b2ffe543f4e8bf959870bb820e05ae53afa17d1fb9185e691b3",
+      "size": 134076,
+      "signature": "RUSLydGy04pSdqP6/EOPJw3ygro0JL3Iiu9n3PUKTq4QinqSE7LCdb3/TZ8jveOCv/d2MFIOJQDRx5gFjNlELcku/fiTORuCkgE=",
+      "signature_trusted_comment": "personal-blog-folio-1.0.0.zip sha256:1a9e24dc3eed0b2ffe543f4e8bf959870bb820e05ae53afa17d1fb9185e691b3 source:d9b9adc422e5",
       "source_commit": "d9b9adc422e5342f467dbabd8977470e5d29583d",
       "released": "2026-12-03"
     }
